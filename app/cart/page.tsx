@@ -13,6 +13,10 @@ export default function CartPage() {
   const [country, setCountry] = useState('')
   const [mounted, setMounted] = useState(false)
 
+<<<<<<< HEAD
+=======
+  // Исправляем ошибку гидратации (чтобы клиент и сервер совпали)
+>>>>>>> 7a204c53f8dc7a926e83acd51bd50b32c4250b36
   useEffect(() => {
     setMounted(true)
   }, [])
@@ -41,6 +45,10 @@ export default function CartPage() {
       <Header />
       
       <div className="flex flex-col lg:flex-row gap-20">
+<<<<<<< HEAD
+=======
+        {/* Левая часть: Список товаров */}
+>>>>>>> 7a204c53f8dc7a926e83acd51bd50b32c4250b36
         <div className="flex-1 space-y-8">
           <Link href="/" className="flex items-center gap-2 text-zinc-500 hover:text-blue-500 transition-colors font-black text-[10px] tracking-widest uppercase mb-12">
             <ArrowLeft size={16} /> Назад к покупкам
@@ -70,6 +78,10 @@ export default function CartPage() {
           </div>
         </div>
 
+<<<<<<< HEAD
+=======
+        {/* Правая часть: Форма */}
+>>>>>>> 7a204c53f8dc7a926e83acd51bd50b32c4250b36
         <div className="w-full lg:w-[450px]">
           <div className="glass p-10 rounded-[3rem] sticky top-32 border border-blue-500/20 shadow-2xl shadow-blue-500/5">
             <h2 className="text-2xl font-black uppercase italic mb-8 flex items-center gap-3">
